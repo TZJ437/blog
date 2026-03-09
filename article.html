@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f4ede2">
+  <title>拾光笔记 | 文章详情</title>
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar reveal">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy">
+          <strong>拾光笔记</strong>
+          <span>mobile journal</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <a class="chip" href="./index.html#stories">返回首页</a>
+        <a class="ghost-btn" id="next-link" href="./index.html">更多文章</a>
+      </div>
+    </header>
+
+    <main id="article-root" class="detail-page reveal">
+      <section class="detail-hero">
+        <div class="detail-breadcrumb">
+          <a href="./index.html">首页</a>
+          <span>/</span>
+          <span id="detail-category">文章</span>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-copy">
+            <span class="eyebrow" id="detail-issue">特刊</span>
+            <h1 id="detail-title">文章标题</h1>
+            <p class="detail-subtitle" id="detail-subtitle">文章副标题</p>
+
+            <div class="detail-meta">
+              <span id="detail-date">2026.03.09</span>
+              <span id="detail-read-time">阅读 10 分钟</span>
+              <span id="detail-location">上海</span>
+            </div>
+
+            <p class="detail-summary" id="detail-summary">文章摘要</p>
+          </div>
+
+          <aside class="author-card">
+            <div class="author-badge"></div>
+            <strong id="author-name">作者</strong>
+            <span id="author-role">角色</span>
+            <p id="author-bio">作者简介</p>
+            <div class="tag-list" id="tag-list"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="detail-content-wrap">
+        <article class="detail-content" id="detail-content"></article>
+
+        <aside class="detail-side">
+          <div class="side-card">
+            <span class="side-label">摘句</span>
+            <blockquote id="detail-quote">一句值得停留的话。</blockquote>
+          </div>
+
+          <div class="side-card">
+            <span class="side-label">文章数据</span>
+            <div class="metric-list">
+              <div class="metric-item">
+                <strong id="detail-views">0</strong>
+                <span>阅读量</span>
+              </div>
+              <div class="metric-item">
+                <strong id="detail-likes">0</strong>
+                <span>点赞</span>
+              </div>
+              <div class="metric-item">
+                <strong id="detail-bookmark">0</strong>
+                <span>收藏率</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="related-section reveal">
+        <div class="section-head">
+          <span class="eyebrow">Related Reading</span>
+          <h2>继续读下去</h2>
+          <p>同一套数据源自动推荐另外三篇文章，方便继续扩展成完整博客。</p>
+        </div>
+        <div class="article-grid" id="related-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./blog-data.js"></script>
+  <script src="./article.js"></script>
+</body>
+</html>

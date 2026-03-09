@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f4ede2">
+  <title>拾光笔记 | 博客首页</title>
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar reveal">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy">
+          <strong>拾光笔记</strong>
+          <span>mobile journal</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <a class="chip" href="#stories">精选文章</a>
+        <a class="ghost-btn" href="#subscribe">立即订阅</a>
+      </div>
+    </header>
+
+    <section class="hero reveal" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Curated for slow reading</span>
+          <h1 id="hero-title">把日常写成<br>值得停留的风景</h1>
+          <p id="hero-summary">这是一张为手机阅读而生的博客首页。</p>
+          <div class="hero-actions">
+            <a class="primary-btn" id="hero-primary" href="./article.html">开始阅读</a>
+            <a class="secondary-btn" href="#editorial">编辑手记</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="floating-note">
+            <strong id="hero-note-title">本周主题</strong>
+            <span id="hero-note-copy">用真实文章数据驱动首页，保留杂志式的阅读质感。</span>
+          </div>
+
+          <div class="hero-visual">
+            <article class="feature-card">
+              <div class="cover" id="hero-cover">
+                <span id="hero-quote">把一篇文章做成值得收藏的首页封面。</span>
+              </div>
+              <div class="feature-meta">
+                <span id="hero-issue">03 月特刊</span>
+                <span id="hero-read-time">阅读 12 分钟</span>
+                <span id="hero-bookmark">收藏率 89%</span>
+              </div>
+              <strong id="hero-feature-title">《在拥挤里寻找自己的安静》</strong>
+
+              <div class="stat-row">
+                <div class="mini-card">
+                  <strong id="stat-articles">00</strong>
+                  <p>精选文章</p>
+                </div>
+                <div class="mini-card">
+                  <strong id="stat-columns">00</strong>
+                  <p>专题栏目</p>
+                </div>
+                <div class="mini-card">
+                  <strong id="stat-minutes">00</strong>
+                  <p>总阅读分钟</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="stories" class="reveal">
+        <div class="section-head">
+          <span class="eyebrow">Featured Stories</span>
+          <h2>今天适合读一点有温度的内容</h2>
+          <p>首页卡片由真实文章数据生成，点击即可进入详情页继续阅读。</p>
+        </div>
+        <div class="article-grid" id="article-grid"></div>
+      </section>
+
+      <section id="editorial" class="columns reveal">
+        <div class="editorial-card reveal">
+          <div class="editorial-head">
+            <span class="avatar" aria-hidden="true"></span>
+            <div>
+              <h3>编辑手记</h3>
+              <p>首页不再是纯展示，而是一个可以持续扩展的静态博客前端。</p>
+            </div>
+          </div>
+          <ul id="editorial-list"></ul>
+        </div>
+
+        <aside class="quote-card reveal">
+          <blockquote id="editorial-quote">“好内容值得一个<br>会呼吸的首页。”</blockquote>
+          <p id="editorial-copy">每篇文章的摘要、标签、阅读时长和详情内容都来自同一个数据源，后续继续加文章只需要补数据。</p>
+        </aside>
+      </section>
+
+      <section id="subscribe" class="cta-panel reveal">
+        <div>
+          <span class="eyebrow">Join the newsletter</span>
+          <h2>每周一封灵感邮件</h2>
+          <p>专题、文章、排版灵感与生活观察，适合作为博客首页的转化收口区。</p>
+        </div>
+        <div class="cta-group">
+          <a class="primary-btn" href="mailto:hello@example.com">邮件订阅</a>
+          <a class="secondary-btn" href="./article.html">查看首篇</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-note reveal">
+      Built as a data-driven mobile-first blog experience.
+    </footer>
+  </div>
+
+  <script src="./blog-data.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
